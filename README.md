@@ -12,7 +12,7 @@ Este proyecto consiste en un programa en Java que permite validar la seguridad d
   - Al menos una letra mayúscula.  
   - Al menos una letra minúscula.  
   - Al menos un número.  
-  - Al menos un carácter especial (`!@#$%^&*()-+`).  
+  - Al menos un carácter especial (`!@#$%^&*()-+?¿=~[]{}<>;:,._`).  
 - Muestra un informe detallado de la validación.  
 - Clasifica la contraseña como:
   - **Segura** ✅ (cumple todos los criterios).  
